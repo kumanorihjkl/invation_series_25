@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gradient-to-br from-gray-50 to-gray-100 min-h-screen;
+}
+
+#gameCanvas {
+  @apply border border-gray-300 rounded-lg shadow-lg bg-white;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
